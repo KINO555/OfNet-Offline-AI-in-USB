@@ -1,0 +1,161 @@
+{
+  "app": {
+    "name": "PortableOfflineAI",
+    "host": "127.0.0.1",
+    "port": 18080,
+    "openBrowser": true,
+    "healthTimeoutSeconds": 180,
+    "healthIntervalMilliseconds": 1000
+  },
+  "hardware": {
+    "profile": "manual",
+    "warnWhenOversized": true
+  },
+  "security": {
+    "apiKeyEnabled": true
+  },
+  "runtime": {
+    "mode": "auto",
+    "nGpuLayers": 35
+  },
+  "model": {
+    "file": "Qwen3.5-4B-Q4_K_M.gguf",
+    "allowAutoDetect": true,
+    "copyToLocalCache": true,
+    "cacheRoot": "%LOCALAPPDATA%\\PortableOfflineAI\\models",
+    "options": [
+      {
+        "id": "qwen2.5-3b",
+        "name": "Qwen2.5 3B Instruct Q4_K_M",
+        "file": "qwen2.5-3b-instruct-q4_k_m.gguf",
+        "downloadUrlChina": "https://hf-mirror.com/Qwen/Qwen2.5-3B-Instruct-GGUF/resolve/main/qwen2.5-3b-instruct-q4_k_m.gguf?download=true",
+        "downloadUrl": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/resolve/main/qwen2.5-3b-instruct-q4_k_m.gguf?download=true",
+        "generation": {
+          "temperature": 0.2,
+          "topP": 0.9,
+          "maxTokens": 1024,
+          "ctxSize": 2048
+        }
+      },
+      {
+        "id": "deepseek-r1-8b",
+        "name": "DeepSeek R1 0528 8B Q4_K_M",
+        "file": "DeepSeek-R1-0528-Qwen3-8B-Q4_K_M.gguf",
+        "downloadUrl": "https://huggingface.co/unsloth/DeepSeek-R1-0528-Qwen3-8B-GGUF/resolve/eb48357c179d34dbf515983f798dfb8752a0f261/DeepSeek-R1-0528-Qwen3-8B-Q4_K_M.gguf",
+        "sha256": "a86349a4180c4e6bb43f874c29c404fa2be3f90b15509bd6d86f697dba724ec1",
+        "generation": {
+          "temperature": 0.2,
+          "topP": 0.95,
+          "maxTokens": 3072,
+          "ctxSize": 8192
+        }
+      },
+      {
+        "id": "qwen3.5-4b",
+        "name": "Qwen3.5 4B Q4_K_M",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "downloadUrl": "https://huggingface.co/ggml-org/Qwen3.5-4B-GGUF/resolve/8d43d974efc48399cb58957ad49c8b26bf5a109c/Qwen3.5-4B-Q4_K_M.gguf",
+        "downloadUrlChina": "https://hf-mirror.com/ggml-org/Qwen3.5-4B-GGUF/resolve/8d43d974efc48399cb58957ad49c8b26bf5a109c/Qwen3.5-4B-Q4_K_M.gguf",
+        "sha256": "217002fa8008ef4fc6d548353a3aebef055a96e6ff8e0e2c0953ef8254a89c14",
+        "generation": {
+          "ctxSize": 8192,
+          "maxTokens": 1024,
+          "temperature": 0.2,
+          "topP": 0.95
+        }
+      }
+    ]
+  },
+  "generation": {
+    "ctxSize": 8192,
+    "threads": 0,
+    "parallel": 1,
+    "temperature": 0.2,
+    "topP": 0.95,
+    "maxTokens": 1024,
+    "maxHistoryMessages": 20,
+    "promptReserveTokens": 384,
+    "systemPrompt": "请用简洁、清晰的语言直接回答。默认用中文，并跟随用户指定的语言。代码放在标注语言的 Markdown 代码块中，保持可直接复制。"
+  },
+  "knowledge": {
+    "enabled": true,
+    "autoUpdateOnStart": true,
+    "maxChunks": 4,
+    "maxChars": 1600,
+    "minScore": 2
+  },
+  "temporaryFiles": {
+    "enabled": true,
+    "maxFiles": 4,
+    "maxBytes": 15728640,
+    "maxChars": 12000,
+    "allowedExtensions": [
+      ".txt",
+      ".md",
+      ".markdown",
+      ".csv",
+      ".log",
+      ".json",
+      ".pdf",
+      ".docx",
+      ".pptx",
+      ".xlsx"
+    ]
+  },
+  "documentExtraction": {
+    "enabled": true,
+    "maxUploadBytes": 15728640,
+    "maxExtractedChars": 120000,
+    "chunkChars": 900,
+    "overlapChars": 120,
+    "maxChunks": 6,
+    "ocrFallbackForPdf": true,
+    "allowedExtensions": [
+      ".txt",
+      ".md",
+      ".markdown",
+      ".csv",
+      ".log",
+      ".json",
+      ".pdf",
+      ".docx",
+      ".pptx",
+      ".xlsx"
+    ]
+  },
+  "chatHistory": {
+    "enabled": true,
+    "defaultSave": false,
+    "directory": "chats",
+    "formats": [
+      "md",
+      "json"
+    ]
+  },
+  "ocr": {
+    "enabled": true,
+    "language": "chi_sim+eng",
+    "dpi": 200,
+    "maxPdfPages": 20,
+    "processTimeoutSeconds": 120,
+    "inputPath": "ocr\\input",
+    "outputPath": "knowledge\\raw\\ocr",
+    "serviceEnabled": true,
+    "serviceHost": "127.0.0.1",
+    "servicePort": 18081,
+    "maxUploadBytes": 5242880,
+    "maxChars": 5000,
+    "allowedExtensions": [
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".bmp",
+      ".tif",
+      ".tiff",
+      ".pdf"
+    ]
+  },
+  "web": {
+    "path": "web"
+  }
+}

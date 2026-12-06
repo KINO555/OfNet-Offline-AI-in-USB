@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">Ofnet</title>
+  <path fill="#191d27" d="M151.04 42.03A89 89 0 1 0 215.65 112.55A14 14 0 0 0 188.07 117.41A61 61 0 1 1 143.79 69.08A14 14 0 0 0 151.04 42.03Z"/>
+  <rect x="166" y="65" width="27" height="27" rx="6" transform="rotate(45 179.5 78.5)" fill="#225bd7"/>
+</svg>

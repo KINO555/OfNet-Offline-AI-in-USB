@@ -1,0 +1,52 @@
+[
+  {
+    "id": "qwen2.5-1.5b",
+    "name": "Qwen2.5 1.5B",
+    "useCase": "兼容优先。适合老电脑、短问答和翻译。",
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "sizeBytes": 1117320736,
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "downloadUrl": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/dd26da440ef0330c47919d1ecae0966d24022222/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "generation": { "ctxSize": 2048, "maxTokens": 640, "temperature": 0.2, "topP": 0.9 }
+  },
+  {
+    "id": "qwen3.5-2b",
+    "name": "Qwen3.5 2B",
+    "useCase": "轻量日用。适合短文档、摘要和中文问答。",
+    "file": "Qwen3.5-2B-Q4_K_M.gguf",
+    "sizeBytes": 1270808032,
+    "sha256": "0bfe35afc9f05b7fac3fa04925e051ac7939a42a8a17ea11afc99701bea826cc",
+    "downloadUrl": "https://huggingface.co/lmstudio-community/Qwen3.5-2B-GGUF/resolve/56333c501c47bc68882166afadf207cb14b2275e/Qwen3.5-2B-Q4_K_M.gguf",
+    "generation": { "ctxSize": 2048, "maxTokens": 768, "temperature": 0.2, "topP": 0.95 }
+  },
+  {
+    "id": "qwen3.5-4b",
+    "name": "Qwen3.5 4B",
+    "useCase": "日常推荐。适合中文写作、多轮对话和文档问答。",
+    "file": "Qwen3.5-4B-Q4_K_M.gguf",
+    "sizeBytes": 3032091584,
+    "sha256": "217002fa8008ef4fc6d548353a3aebef055a96e6ff8e0e2c0953ef8254a89c14",
+    "downloadUrl": "https://huggingface.co/ggml-org/Qwen3.5-4B-GGUF/resolve/8d43d974efc48399cb58957ad49c8b26bf5a109c/Qwen3.5-4B-Q4_K_M.gguf",
+    "generation": { "ctxSize": 8192, "maxTokens": 1024, "temperature": 0.2, "topP": 0.95 }
+  },
+  {
+    "id": "qwen3.5-9b",
+    "name": "Qwen3.5 9B",
+    "useCase": "高配选装。适合较复杂的文档与分析任务。建议 24 GB 内存或有可用独显加速。",
+    "file": "Qwen3.5-9B-Q4_K_M.gguf",
+    "sizeBytes": 5627044256,
+    "sha256": "cd76ec205963b3b33350093e6904d9de16c4e666fd104e1f632d25c7f15f2a13",
+    "downloadUrl": "https://huggingface.co/lmstudio-community/Qwen3.5-9B-GGUF/resolve/d9006465af6fc714af653e381fbfa55ead5af84b/Qwen3.5-9B-Q4_K_M.gguf",
+    "generation": { "ctxSize": 4096, "maxTokens": 1536, "temperature": 0.2, "topP": 0.95 }
+  },
+  {
+    "id": "deepseek-r1-8b",
+    "name": "DeepSeek R1 0528 8B",
+    "useCase": "适合数学、代码和多步推理。生成时间较长，建议 24 GB 内存或 8 GB 显存的独显。",
+    "file": "DeepSeek-R1-0528-Qwen3-8B-Q4_K_M.gguf",
+    "sizeBytes": 5027785216,
+    "sha256": "a86349a4180c4e6bb43f874c29c404fa2be3f90b15509bd6d86f697dba724ec1",
+    "downloadUrl": "https://huggingface.co/unsloth/DeepSeek-R1-0528-Qwen3-8B-GGUF/resolve/eb48357c179d34dbf515983f798dfb8752a0f261/DeepSeek-R1-0528-Qwen3-8B-Q4_K_M.gguf",
+    "generation": { "ctxSize": 8192, "maxTokens": 3072, "temperature": 0.2, "topP": 0.95 }
+  }
+]

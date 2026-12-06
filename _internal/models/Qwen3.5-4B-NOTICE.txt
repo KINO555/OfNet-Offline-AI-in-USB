@@ -1,0 +1,15 @@
+Qwen3.5-4B Q4_K_M
+
+Original model: Qwen Team / Alibaba Cloud
+https://huggingface.co/Qwen/Qwen3.5-4B
+
+GGUF conversion: ggml-org
+https://huggingface.co/ggml-org/Qwen3.5-4B-GGUF
+
+GGUF revision: 8d43d974efc48399cb58957ad49c8b26bf5a109c
+File: Qwen3.5-4B-Q4_K_M.gguf
+Size: 3032091584 bytes
+SHA-256: 217002fa8008ef4fc6d548353a3aebef055a96e6ff8e0e2c0953ef8254a89c14
+License: Apache License 2.0
+Local copy: ../docs/Apache-2.0.txt
+https://www.apache.org/licenses/LICENSE-2.0.txt
